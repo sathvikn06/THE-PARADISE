@@ -1,0 +1,6 @@
+{
+  "name": "Paradise Movie Reveal",
+  "description": "A cinematic, single-file HTML movie reveal page featuring Nani, built without frameworks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
